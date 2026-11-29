@@ -1,12 +1,4 @@
-# romano-python-rmi-lab
-my output for IT-120 
-
-Translating Java RMI Architecture to Python Distributed Objects (Pyro5)Student: Jovan Krizstian N. Romano (Dottermemes)Repository: https://github.com/Dottermemes/romano-python-rmi-lab
-
-
-Objective
-
-Analyze a multi-file Java Remote Method Invocation (RMI) project (JAVA_RMI_IV) and translate its core distributed object architecture into an equivalent Python-based distributed system using Pyro5 (Python Remote Objects).Project Structureromano-python-rmi-lab/
+Translating Java RMI Architecture to Python Distributed Objects (Pyro5)Student: Jovan Krizstian N. Romano (Dottermemes)Repository: https://github.com/Dottermemes/romano-python-rmi-labObjectiveAnalyze a multi-file Java Remote Method Invocation (RMI) project (JAVA_RMI_IV) and translate its core distributed object architecture into an equivalent Python-based distributed system using Pyro5 (Python Remote Objects).Project Structureromano-python-rmi-lab/
 ├── product.py        # Remote interface / abstract base class (equivalent to Product.java)
 ├── server.py         # Remote ProductImpl class, daemon setup, and Name Server bindings (equivalent to Server.java, ProductImpl.java, and ServerImpl.java)
 ├── client.py         # Name Server lookup and remote method invocation (equivalent to Client.java)
