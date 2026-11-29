@@ -1,2 +1,2 @@
 # romano-python-rmi-lab
-my out for IT-120 
+my output for IT-120 
